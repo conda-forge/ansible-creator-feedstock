@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "26.11.1"
+  version: "26.12.0"
 
 package:
   name: ansible-creator
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/ansible-creator/ansible_creator-${{ version }}.tar.gz
-  sha256: 99eebe6dba30539eb76549d2bdcaee692dd0b2b48e6f942abc5728ce2ec9f4e5
+  sha256: 7fe95779ed08c90a4bdbfe6110a21c52afc21b9af97de0bb2cc6b2bdcc4f191b
 
 build:
   noarch: python
